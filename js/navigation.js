@@ -16,44 +16,14 @@ const questionSequence = [
     difficulty: "basic",
   },
   {
-    title: "Matrix: Question 1",
-    qfile:
-      "questions/Finding the reduced row echelon form of a 4_4 matrix-question2.xml",
-    qname: "",
-    topic: "systems_of_linear_equations",
-    difficulty: "basic",
-  },
-  {
     title: "Matrix: Question 2",
-    qfile: "questions/Finding the reduced row echelon form of a 4_4 matrix.xml",
-    qname: "",
-    topic: "systems_of_linear_equations",
-    difficulty: "intermediate",
-  },
-  {
-    title: "Matrix: Question 3",
     qfile: "questions/For what values of k does system have no solutions.xml",
     qname: "",
     topic: "systems_of_linear_equations",
     difficulty: "intermediate",
   },
   {
-    title: "Matrix: Question 4",
-    qfile:
-      "questions/Reduced Row Echelon Form from a set of matrices-question2.xml",
-    qname: "",
-    topic: "systems_of_linear_equations",
-    difficulty: "advanced",
-  },
-  {
-    title: "Matrix: Question 5",
-    qfile: "questions/Reduced Row Echelon Form.xml",
-    qname: "",
-    topic: "systems_of_linear_equations",
-    difficulty: "advanced",
-  },
-  {
-    title: "Matrix: Question 6",
+    title: "Matrix: Question 3",
     qfile: "questions/Indicating the argument used in the proof.xml",
     qname: "",
     topic: "systems_of_linear_equations",

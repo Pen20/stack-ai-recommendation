@@ -649,7 +649,27 @@
     <div id="question-navigator">
       <div id="question-progress">
         <span id="current-question">1</span> of
-        <span id="total-questions">7</span>
+        <span id="total-questions">5</span>
+      </div>
+
+      <!-- AI Engine Selector -->
+      <div
+        id="ai-engine-selector"
+        style="text-align: center; margin-top: 20px; margin-bottom: 10px"
+      >
+        <label
+          for="ai-engine-select"
+          style="font-weight: 600; margin-right: 10px"
+          >Choose AI Engine:</label
+        >
+        <select
+          id="ai-engine-select"
+          style="padding: 8px 12px; font-size: 14px"
+        >
+          <option value="gpt4o" selected>GPT‑4o</option>
+          <option value="gemini">Gemini</option>
+          <option value="deepseek">DeepSeek</option>
+        </select>
       </div>
 
       <!-- Navigation Buttons -->
@@ -663,17 +683,16 @@
 
     <!-- Single Question Container -->
     <div id="current-question-container">
-      <div class="question-type-badge" id="question-type">
-        Question Type: STACK Questions with the use of AI
-      </div>
-      <h2 id="question-title">Systems of Linear Equations: Row reduction</h2>
+      <div class="question-type-badge" id="question-type"></div>
+      <h2 id="question-title"></h2>
       <div
         id="question-content"
         class="container-fluid que stack"
-        data-qfile="questions/ 
-        Basic Maths-System of Equations with No Solution.xml"
+        data-qfile="questions/Basic Maths-System of Equations with No Solution.xml"
       ></div>
     </div>
+    <!-- AI Feedback Display Area -->
+    <div id="ai-feedback-container" class="ai-response"></div>
 
     <script>
       var imageDir = "";
